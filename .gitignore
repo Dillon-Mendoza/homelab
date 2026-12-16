@@ -1,0 +1,17 @@
+# Secrets and local config
+.env
+*.conf
+!*.conf.example
+hosts.txt
+*.key
+*.pem
+
+# Logs and local diagrams
+logs/
+*.log
+draw.io/
+
+# Python
+__pycache__/
+*.pyc
+venv/
